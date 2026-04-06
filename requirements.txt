@@ -1,0 +1,13 @@
+requirements.txt
+ultralytics
+opencv-python
+torch
+torchvision
+numpy
+matplotlib
+segment-anything
+diffusers
+transformers
+accelerate
+pillow
+open3d
